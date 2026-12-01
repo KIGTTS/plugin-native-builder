@@ -19,5 +19,27 @@
     "resources": "导入项目、编译工具和依赖，保存编译结果。",
     "app-control": "按你的操作管理原生插件项目并导出构建结果。",
     "network": "从官方仓库下载 Android 编译库。"
+  },
+  "permissionPurposeLocalizations": {
+    "en": {
+      "resources": "Import projects, compilers, and dependencies, and save build output.",
+      "app-control": "Manage native plugin projects and export build output when you request it.",
+      "network": "Download Android build libraries from the official repository."
+    },
+    "ja": {
+      "resources": "プロジェクト、コンパイルツール、依存関係をインポートし、ビルド結果を保存します。",
+      "app-control": "操作に応じてネイティブプラグインのプロジェクトを管理し、ビルド結果をエクスポートします。",
+      "network": "公式リポジトリから Android のビルド用ライブラリをダウンロードします。"
+    },
+    "ko": {
+      "resources": "프로젝트, 컴파일 도구와 종속성을 가져오고 빌드 결과를 저장합니다.",
+      "app-control": "사용자 조작에 따라 네이티브 플러그인 프로젝트를 관리하고 빌드 결과를 내보냅니다.",
+      "network": "공식 저장소에서 Android 빌드 라이브러리를 내려받습니다."
+    },
+    "zh-TW": {
+      "resources": "匯入專案、編譯工具和相依套件，並儲存建置結果。",
+      "app-control": "依你的操作管理原生外掛專案，並匯出建置結果。",
+      "network": "從官方儲存庫下載 Android 編譯程式庫。"
+    }
   }
 }
